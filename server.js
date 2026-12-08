@@ -1,3 +1,16 @@
+const math = require("./payment");
+const createUser = require("./user");
+
+console.log("Addition:", math.add(10, 5));
+
+const user = createUser(
+    "Alex",
+    "alex@example.com"
+);
+
+console.log(user);
+console.log(user.role)
+
 function startServer() {
     console.log("Backend server started");
 }
