@@ -11,6 +11,10 @@ const user = createUser(
 console.log(user);
 console.log(user.role)
 
+const name = process.argv[2];
+
+console.log(`Welcome ${name}`);
+
 function startServer() {
     console.log("Backend server started");
 }
